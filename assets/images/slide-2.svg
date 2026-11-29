@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="520" fill="url(#bg2)"/>
+  <rect width="1200" height="520" fill="url(#grid2)"/>
+  <circle cx="1020" cy="120" r="190" fill="#818cf8" opacity="0.14"/>
+  <circle cx="180" cy="430" r="140" fill="#818cf8" opacity="0.10"/>
+  <rect x="80" y="95" width="140" height="34" rx="17" fill="rgba(255,255,255,0.12)" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="150" y="117" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#818cf8">SLIDE 02 / 05</text>
+  <text x="80" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Adaptive Dark &amp; Light Themes</text>
+  <text x="80" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#e2e8f0">CSS custom property tokens paired with localStorage theme persistence</text>
+  <rect x="80" y="315" width="460" height="125" rx="14" fill="rgba(15,23,42,0.45)" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+  <rect x="108" y="344" width="12" height="12" rx="6" fill="#818cf8"/>
+  <rect x="132" y="344" width="210" height="12" rx="6" fill="rgba(255,255,255,0.28)"/>
+  <rect x="108" y="376" width="390" height="10" rx="5" fill="rgba(255,255,255,0.16)"/>
+  <rect x="108" y="400" width="310" height="10" rx="5" fill="rgba(255,255,255,0.16)"/>
+  <rect x="640" y="315" width="480" height="125" rx="14" fill="rgba(15,23,42,0.45)" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+  <rect x="668" y="345" width="110" height="65" rx="10" fill="#818cf8" opacity="0.22" stroke="#818cf8" stroke-width="1"/>
+  <rect x="796" y="345" width="140" height="65" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <rect x="954" y="345" width="140" height="65" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+</svg>

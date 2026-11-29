@@ -3,111 +3,166 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Basic Website</title>
+  <title>Basic Website — Modular Responsive Showcase</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigation -->
-  <header>
-    <h1>Basic Website</h1>
-    <nav>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <button id="themeToggle">🌙 Dark Mode</button>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Basic<span>Web</span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav id="primaryNav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Dark Mode</button>
+    </div>
   </header>
 
-  <!-- Home Section -->
-  <section id="home" class="hero">
-    <h2>Welcome to Basic Website</h2>
-    <p>This is a modern, fully responsive one-page website.</p>
-    <button id="ctaButton">Get Started</button>
-  </section>
-
-  <!-- Image Carousel -->
-  <section class="carousel">
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <img src="assets/images/image1.jpg" alt="Image 1">
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <span class="hero-badge">Responsive Web Systems</span>
+        <h2>Clean, Adaptive One-Page Web Architecture</h2>
+        <p>Built with semantic HTML5, modular CSS3 theming, and Vanilla ES6 JavaScript — engineered for fast loads and effortless customization across all viewports.</p>
+        <div class="hero-actions">
+          <button id="ctaButton" class="btn-primary" type="button">Explore Features</button>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
       </div>
-      <div class="carousel-item">
-        <img src="assets/images/image2.jpg" alt="Image 2">
+    </section>
+
+    <section id="showcase" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Interactive System Showcase</h2>
+          <p>Browse core architectural modules using keyboard arrows, slide dots, or navigation buttons.</p>
+        </div>
+        <div class="carousel" role="region" aria-label="Feature Showcase Carousel" tabindex="0">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="assets/images/slide-1.svg" alt="Responsive Layout Architecture">
+            </div>
+            <div class="carousel-item">
+              <img src="assets/images/slide-2.svg" alt="Adaptive Dark and Light Themes">
+            </div>
+            <div class="carousel-item">
+              <img src="assets/images/slide-3.svg" alt="Interactive Media Carousel">
+            </div>
+            <div class="carousel-item">
+              <img src="assets/images/slide-4.svg" alt="Validated Contact Workflow">
+            </div>
+            <div class="carousel-item">
+              <img src="assets/images/slide-5.svg" alt="Zero-Dependency Performance">
+            </div>
+          </div>
+          <button class="carousel-control prev" type="button" aria-label="Previous slide">&#10094;</button>
+          <button class="carousel-control next" type="button" aria-label="Next slide">&#10095;</button>
+          <div class="carousel-dots" id="carouselDots" aria-label="Slide indicators"></div>
+        </div>
       </div>
-      <div class="carousel-item">
-        <img src="assets/images/image3.jpg" alt="Image 3">
+    </section>
+
+    <section id="about" class="section-block alt-surface">
+      <div class="container about-grid">
+        <div>
+          <h2>About This Project</h2>
+          <p>Basic Website demonstrates how clean web fundamentals deliver modern interactivity without framework bloat. Every layout container, theme variable, and interactive widget adapts cleanly from mobile screens to wide desktop displays.</p>
+        </div>
+        <div class="about-metrics">
+          <div class="metric-card">
+            <strong>0 Deps</strong>
+            <span>Pure Vanilla Stack</span>
+          </div>
+          <div class="metric-card">
+            <strong>Dark/Light</strong>
+            <span>Saved Theme Mode</span>
+          </div>
+          <div class="metric-card">
+            <strong>WCAG</strong>
+            <span>Accessible Controls</span>
+          </div>
+        </div>
       </div>
-      <div class="carousel-item">
-        <img src="assets/images/image4.jpg" alt="Image 4">
+    </section>
+
+    <section id="features" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Core Capabilities</h2>
+          <p>Essential UI building blocks structured for reliability and maintainability.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#9635;</div>
+            <h3>Responsive CSS Grid</h3>
+            <p>Fluid multi-column layouts and sticky header navigation that adapt seamlessly across smartphones, tablets, and desktops.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#9680;</div>
+            <h3>Persistent Theme Engine</h3>
+            <p>Instant dark and light mode switching backed by CSS custom properties and browser storage persistence.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#10003;</div>
+            <h3>Validated Contact Form</h3>
+            <p>Real-time field checking for name, email format, and message length with clear inline accessibility feedback.</p>
+          </article>
+        </div>
       </div>
-      <div class="carousel-item">
-        <img src="assets/images/image5.jpg" alt="Image 5">
+    </section>
+
+    <section id="contact" class="section-block alt-surface">
+      <div class="container contact-wrap">
+        <div class="section-head">
+          <h2>Contact Us</h2>
+          <p>Test the interactive client-side validation workflow below.</p>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Pushpika Odisha" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+          <p id="formMessage" role="status" aria-live="polite"></p>
+        </form>
       </div>
-    </div>
-    <button class="carousel-control prev">&#10094;</button>
-    <button class="carousel-control next">&#10095;</button>
-  </section>
+    </section>
+  </main>
 
-  <!-- About Section -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am a web developer passionate about creating modern and responsive websites.</p>
-  </section>
+  <button id="scrollToTop" type="button" title="Back to top" aria-label="Scroll to top">&#8679;</button>
 
-  <!-- Features Section -->
-  <section id="features">
-    <h2>Features</h2>
-    <div class="features">
-      <div class="feature">
-        <h3>Feature One</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      </div>
-      <div class="feature">
-        <h3>Feature Two</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      </div>
-      <div class="feature">
-        <h3>Feature Three</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <form id="contactForm">
-      <label for="name">Name:</label>
-      <input type="text" id="name" name="name" required>
-
-      <label for="email">Email:</label>
-      <input type="email" id="email" name="email" required>
-
-      <label for="message">Message:</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-
-      <button type="submit">Send Message</button>
-    </form>
-    <p id="formMessage"></p>
-  </section>
-
-  <!-- Scroll-to-Top Button -->
-  <button id="scrollToTop" title="Go to top">&#8679;</button>
-
-  <!-- Social Media Icons -->
-  <div class="social-icons">
-    <a href="https://facebook.com" target="_blank"><img src="assets/icons/facebook.png" alt="Facebook"></a>
-    <a href="https://twitter.com" target="_blank"><img src="assets/icons/twitter.png" alt="Twitter"></a>
-    <a href="https://instagram.com" target="_blank"><img src="assets/icons/instagram.png" alt="Instagram"></a>
-    <a href="https://linkedin.com" target="_blank"><img src="assets/icons/linkedin.png" alt="LinkedIn"></a>
+  <div class="social-icons" aria-label="Social Links">
+    <a href="https://github.com/pushpikaodisha" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.3 18.3v-7H6v7h2.3Zm-1.15-8a1.34 1.34 0 1 0 0-2.68 1.34 1.34 0 0 0 0 2.68ZM18.3 18.3v-3.9c0-2.1-1.1-3.1-2.6-3.1-1.2 0-1.7.7-2 1.1v-1h-2.3v6.9h2.3v-3.8c0-1 .2-1.9 1.4-1.9 1.2 0 1.2 1.1 1.2 2v3.7h2Z"/></svg>
+    </a>
+    <a href="mailto:pushpikaodisha.contact@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8 7 8-5H4l8 5Zm0 2-8-5v10h16V8l-8 5Z"/></svg>
+    </a>
   </div>
 
-  <!-- Footer -->
   <footer>
-    <p>&copy; 2025 Basic Website</p>
+    <div class="container">
+      <p>&copy; 2026 Basic Website &middot; Engineered by Pushpika Odisha</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>

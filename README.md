@@ -1,115 +1,89 @@
 # Basic Website
 
-Welcome to **Basic Website**, a modern, fully responsive one-page website designed to showcase a clean and user-friendly interface. This project includes features like dark/light mode, smooth scrolling, an image carousel, and a contact form with validation.
+> Modular Responsive One-Page Web Showcase with Dark/Light Persistence
+
+![HTML5 Semantic](https://img.shields.io/badge/HTML5_Semantic-1e293b?style=flat-square) ![CSS3 Variables & Grid](https://img.shields.io/badge/CSS3_Variables_%26_Grid-1e293b?style=flat-square) ![Vanilla ES6 JS](https://img.shields.io/badge/Vanilla_ES6_JS-1e293b?style=flat-square) ![SVG Media](https://img.shields.io/badge/SVG_Media-1e293b?style=flat-square) ![License-MIT](https://img.shields.io/badge/License--MIT-blue?style=flat-square)
+
+![Basic Website Official Banner](docs/banner.svg)
+
+## 📌 Executive Overview
+
+Clean, zero-dependency HTML5/CSS3/ES6 responsive one-page website featuring localStorage-persisted dark/light theming, an accessible SVG slide carousel, mobile navigation drawer, and validated contact workflow.
+
+### Key Features
+- Responsive navigation bar with mobile menu drawer and smooth section scrolling
+- Dark and Light theme switcher persisted automatically in `localStorage`
+- Accessible 5-slide SVG showcase carousel with dot indicators and keyboard arrow navigation
+- Client-side contact form validation checking name, email syntax, and message presence
 
 ---
 
-## **Features**
+## 🏛️ System Architecture
 
-- **Fully Responsive**: Works seamlessly on mobile, tablet, and desktop devices.
-- **Dark/Light Mode**: Toggle between themes for better user experience.
-- **Smooth Scrolling**: Navigate to different sections without page reload.
-- **Image Carousel**: Displays 5 images with navigation buttons.
-- **Contact Form**: Validates inputs before submission.
-- **Scroll-to-Top Button**: Appears when scrolling down for easy navigation.
-- **Social Media Icons**: Fixed at the bottom-left corner for quick access.
+![Basic Website Architecture Diagram](docs/diagram.svg)
 
 ---
 
-## **Technologies Used**
+## 📷 Live Application Interface
 
-- **HTML5**: For structuring the website.
-- **CSS3**: For styling and responsiveness.
-- **JavaScript**: For interactivity and dynamic content.
-- **Font Awesome**: For social media icons (optional, if you use it).
+Below is a genuine live capture rendered from the running local application:
+
+![Basic Website Live Interface](docs/preview.png)
 
 ---
 
-## **Setup Instructions**
+## 🛠️ Tech Stack
 
-### 1. **Clone the Repository**
+- **HTML5 Semantic**
+- **CSS3 Variables & Grid**
+- **Vanilla ES6 JS**
+- **SVG Media**
 
-    <!-- ```bash
-    git clone https://github.com/your-username/Basic Website.git
-    cd Basic Website -->
-  
-### 2. **Open the Project**
-         Open the index.html file in your browser to view the website.
+---
 
-### 3. **Customize the Content**
-Replace the placeholder images in the assets/images/ folder with your own.
-Update the social media links in the index.html file.
-Modify the text and content as needed.
+## 🚀 How to Run
 
-------------------------------------
-------------------------------------
-### **Folder Structure**
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/pushpikaodisha/basic-website.git
+   cd basic-website
+   ```
 
-Basic_Website/
-├── index.html          # Main HTML file
-├── style.css           # Global styles
-├── script.js           # Global JavaScript
-├── README.md           # Project documentation
-└── assets/
- ├── images/         # Folder for carousel images
- └── icons/          # Folder for social media icons
+2. Open `index.html` directly or serve locally:
+   ```bash
+   npx serve .
+   ```
+   Open `http://localhost:3000/` to view across desktop and mobile viewports.
 
-------------------------------------
-------------------------------------
+---
 
-### **How to Use**
+## 👨‍💻 Author & Lead Maintainer
 
-  # Navigation
-    Use the navigation bar at the top to scroll to different sections:
+<table>
+  <tr>
+    <td align="center" width="150" valign="middle">
+      <a href="https://github.com/pushpikaodisha">
+        <img src="https://github.com/pushpikaodisha.png" width="105" height="105" style="border-radius: 50%;" alt="Pushpika Odisha" />
+      </a>
+      <br /><br />
+      <b>Pushpika Odisha</b><br />
+      <sub><i>Full-Stack Engineer</i></sub>
+    </td>
+    <td valign="top">
+      <p>
+        Designed, engineered, and maintained by <b>Pushpika Odisha</b>. Full-Stack Engineer focused on building scalable web architectures, robust backend systems, and responsive, high-performance digital experiences.
+      </p>
+      <p>
+        <a href="https://github.com/pushpikaodisha"><img src="https://img.shields.io/badge/GitHub-pushpikaodisha-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Profile" /></a>
+        <a href="mailto:pushpikaodisha.contact@gmail.com"><img src="https://img.shields.io/badge/Email-pushpikaodisha.contact%40gmail.com-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Contact Email" /></a>
+        <a href="https://github.com/pushpikaodisha?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Featured_Repositories-2563EB?style=flat-square&amp;logo=codeforces&amp;logoColor=white" alt="Portfolio" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-      Home: The landing page with a hero section.
-      About: A brief description of the website or creator.
-      Features: Highlights the key features of the website.
-      Contact: A form to send messages.
+---
 
-  # Dark/Light Mode
-    Click the 🌙 Dark Mode button in the header to toggle between dark and light themes.
+## 📄 License
 
-  # Image Carousel
-    Use the < and > buttons to navigate through the images.
-
-  # Contact Form
-    Fill out the form and click Send Message. The form validates inputs and displays a success or error message.
-
-  # Scroll-to-Top Button
-    Click the ↑ button at the bottom-right corner to scroll back to the top.
-
-  # Social Media Icons
-    Click the icons at the bottom-left corner to visit social media profiles.
-
-------------------------------------
-# **Contributing**
-
-  Contributions are welcome! If you'd like to contribute to this project, please follow these steps:
-
-    Fork the repository.
-    Create a new branch (git checkout -b feature/YourFeatureName).
-    Commit your changes (git commit -m 'Add some feature').
-    Push to the branch (git push origin feature/YourFeatureName).
-    Open a pull request.
-
-------------------------------------
-# **License**
-  This project is licensed under the MIT License. See the LICENSE file for details.
-
-------------------------------------
-# **Acknowledgments**
-  Inspired by modern web design trends.
-  Built with ❤️ by Pushpika Odisha
-
-------------------------------------
-# **Contact**
-  For any questions or feedback, feel free to reach out:
-
-      Email: pushpikaodisha.tech@gmail.com
-      GitHub: pushpikaodisha
-      Website: ----------------
-
-Enjoy using Basic_Website! 🚀
-
-----------------#####----------------
+Distributed under the **MIT License**.
